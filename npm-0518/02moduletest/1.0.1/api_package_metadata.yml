@@ -1,0 +1,46 @@
+{
+    "dependencies": {
+        "ws": "~0.4.32",
+        "a2moduletest": "1.0.1"
+    },
+    "name": "02moduletest",
+    "version": "1.0.1",
+    "main": "index.js",
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "02moduletest@1.0.1",
+    "_shasum": "013934545ae1cf25288365c4d411a69d2f9f5fff",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.11.2",
+    "_npmUser": {
+        "name": "2406tset",
+        "email": "ares93@ymail.com"
+    },
+    "dist": {
+        "shasum": "013934545ae1cf25288365c4d411a69d2f9f5fff",
+        "tarball": "https://registry.npmjs.org/02moduletest/-/02moduletest-1.0.1.tgz",
+        "integrity": "sha512-gcbbMc6P2FqgHwWR3Ea3T4yCvpVpZjfLV4U3o0NOe0nTOXYfXvp7dCuBbZ+2CaNZErJLwaPj8EDfKyRSPog//Q==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIB8ahJ0crIW5LOY1/qazsjPikD6EkXwE2NmUAXO/YqKmAiBfXtl8xEDpLVQYdEOu4LyzN+qD8Z2/5gMRkC2lSEaLvQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "2406tset",
+            "email": "ares93@ymail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02moduletest-1.0.1.tgz_1508879662636_0.17333467141725123"
+    }
+}

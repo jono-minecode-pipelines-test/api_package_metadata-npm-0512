@@ -1,0 +1,50 @@
+{
+    "name": "157_advanture_game",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "157_advanture_game": "game.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.14.9"
+    },
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.3.1"
+    },
+    "_id": "157_advanture_game@1.0.0",
+    "gitHead": "2497945dddd05467f2618cc4338ca63f8324dd41",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-GZzrISxc+/yi/LXCOBVD+MYkQY9m2fYj/pG26++BBxIv7rHtC5j9r1O7REJUpO8t8xD36vv9dXCImS7qTNeg/g==",
+        "shasum": "1ac5d907fddfa8afb17a2022d78f0b95e54c5995",
+        "tarball": "https://registry.npmjs.org/157_advanture_game/-/157_advanture_game-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 25055,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDTiqWq++0xPZb9zlIxdFlLrHaz8N57z+advn4lGkxogAIhANcHI02HL3oFB3OjGeialVtc1mIX5fesknfYqVkxVEh3"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "faizanaaz23",
+        "email": "mmfaizanhussain@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/157_advanture_game_1.0.0_1719678846679_0.32884832188861424"
+    },
+    "_hasShrinkwrap": false
+}

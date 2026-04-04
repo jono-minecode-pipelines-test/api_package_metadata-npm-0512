@@ -1,0 +1,45 @@
+{
+    "name": "02day",
+    "version": "1.0.0",
+    "description": "npm\u7b2c\u4e00\u6b21\u4e0a\u4f20\u6587\u4ef6\r ##Usage\r <!DOCTYPE html>\r <html lang=\"en\">\r     <head>\r         <meta charset=\"utf-8\">\r     </head>\r     <body>\r     12344555;\r     <p>1221442</p>\r     </body>\r </html>",
+    "main": "index.html",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "\u540c\u6b65\u548c\u5f02\u6b65",
+        "get\u548cpost"
+    ],
+    "author": "",
+    "license": "ISC",
+    "_id": "02day@1.0.0",
+    "_shasum": "6e8989d4b6144ca9f82aae4e499086b2b7df52ba",
+    "_from": ".",
+    "_npmVersion": "3.10.10",
+    "_nodeVersion": "6.9.5",
+    "_npmUser": {
+        "name": "xhm3512",
+        "email": "xhm3512@163.com"
+    },
+    "dist": {
+        "shasum": "6e8989d4b6144ca9f82aae4e499086b2b7df52ba",
+        "tarball": "https://registry.npmjs.org/02day/-/02day-1.0.0.tgz",
+        "integrity": "sha512-zIj7PIyIl36Npb4buuc15DMrbyiHcVs6AC6MqKAU2KVoRVNtYj3tyh0/L14GZOHTTjSe26A/h3RllSPKglW40A==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC4jxhWFqcjh7j2ZbdxHJzCywM4HI3xOwchG7PzZ5ykgAIhANt9MDC2U51qymYZ1FD/xO+UD0ek0fjn7+BP0KM66DCx"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "xhm3512",
+            "email": "xhm3512@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/02day-1.0.0.tgz_1491530967200_0.7689268279355019"
+    }
+}

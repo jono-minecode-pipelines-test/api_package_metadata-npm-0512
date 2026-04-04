@@ -1,0 +1,49 @@
+{
+    "name": "06-why_utils_521",
+    "version": "1.0.0",
+    "description": "a javascript utils",
+    "main": "index.js",
+    "keywords": [
+        "math",
+        "why",
+        "521",
+        "format"
+    ],
+    "author": {
+        "name": "why"
+    },
+    "license": "MIT",
+    "_id": "06-why_utils_521@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-7wGM+Oqc7Q1zvzDX3Fa4R0Lk0jTuvMo8jhWrImKht0Km4iBT2UCyGrxQR3YVBjDDot/IAW2Ra8Bhoch0jFHZ8w==",
+        "shasum": "48c5369ae4ed54cbcb3de535cfa70113cede4bed",
+        "tarball": "https://registry.npmjs.org/06-why_utils_521/-/06-why_utils_521-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 522,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDpGN6/xYG/0OsntijA4F33UeNVE3gIw1THOggdSDiQGAIgSau4xFygyadKAgAi54X7byN0AbTSpvTL3X3RXNdBL4o="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjhHE/ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmqv1A//VKB/m7PB7Oq+ZFumZRodQA09tWeNTimakugGD1U3o/5wx1Gc\r\nw9EadfeaQYM4ed+hrn4LqWGtKcZrh7RWbb9SLdoqqtq6Jmz/BrdMMZgiJibY\r\nT86gJRTbPhwpPPe61nixKhDeQZYzst8WD0VRaaPxCeyNkpMgSkX2u2YPqilM\r\ncucFM/TdFZVQRM8155huo/5oR+EaHAxDg/+FSFBQ9sir/SkyCmLYPe+sfxGQ\r\n8NbyCQqBEu6uAqcxKVDFKiw4fVmDIeSewB1snEPQNJpMzkcQ5HM36u2PWYgS\r\nCHNXnSv3MUVFAV8rf4WKFghPj6XmVpO3F7SFfMPxsUmwIILCa2MvopsRA/4K\r\nZMfwQLrE8s0rTf2Buv0GCTVg7neL7exbAUE4vjLL3mdQiAaF0JKLFXWsfIwD\r\nrSBYlrXqugWPp++5pdvUGAZHbVmlzLUn8JjvOOajQWbdr7GpO2QbZ4T8YitN\r\nh1yhp1+Ml6YKBz/VnSqnrwtfvTtQ4mUpjzBgwptYOtcJZ9NwEGXPdj81+dOS\r\n8YTrOCeg6iQmHYOwq5FZukFq+VL8b7GWYf3qO4NrJ/iti+IJkIfGw5cRF3RK\r\niawFmGx08F6lMV0apizKkC2AujcgXudD2ern5Zzn77aLDYxqyLvt+6P8evlL\r\nn/9YDohIzkjgXRduCdc/4NBrMO+2PVI8kIs=\r\n=y5Mo\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "azcy01",
+        "email": "3245308102@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "azcy01",
+            "email": "3245308102@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06-why_utils_521_1.0.0_1669624126835_0.24267911560723476"
+    },
+    "_hasShrinkwrap": false
+}

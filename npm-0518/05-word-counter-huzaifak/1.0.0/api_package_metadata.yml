@@ -1,0 +1,58 @@
+{
+    "name": "05-word-counter-huzaifak",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "",
+    "main": "index.js",
+    "bin": {
+        "05-word-counter-huzaifak": "app.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.2.0",
+        "inquirer": "^9.1.4"
+    },
+    "devDependencies": {
+        "@types/chalk": "^2.2.0",
+        "@types/inquirer": "^9.0.3",
+        "@types/node": "^18.11.18"
+    },
+    "gitHead": "98a794eda6a8f4f3f7b196e1fa9356228c57bd68",
+    "_id": "05-word-counter-huzaifak@1.0.0",
+    "_nodeVersion": "18.12.1",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-j1QVjbsyB599EgDrggoNYvW7MXW6BNnJQ20cZ4LKhJ4+siITwPVt3B4/vT0LRJS3YjD2uJbb2/omtMTG/zUQ5A==",
+        "shasum": "52969fccf8ec7495814a5ba38f3dd63f760ccbdd",
+        "tarball": "https://registry.npmjs.org/05-word-counter-huzaifak/-/05-word-counter-huzaifak-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 12668,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDxIE0YYEx+UFn9eDrqSTqORcNn+YfFsgtAjVElx29vdAIhAONlqeVA3tfRzEljELydE7pz4XwNe+/U7t2msmu+4UlQ"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjrOD6ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoSyRAAmikQndmgQBF+8KhF6TiPvSvRAG+p7sh/5v4nZnUQWKvVKgow\r\n9WLoTqROmWlQ1RUhVLT42ueONNUOukutpEEYrpdbfqMjoKW+eAxeTa5/3U9M\r\n8lILONymlWkMDGLiRciOUBGakp+JQtW+2rsOTuS6hYlGe1pVRx67NgjA2Gty\r\nGSK4GaEBcnhkcFE5X6aSXszIei6UpIPkHnT4ADX3UQs5Fk6Dt50ReR82L/w2\r\ntkFELMjZJsPEXbD+OG4M/QGYR3zIrK1Z/DTa6vurpJP6JignQso6n6P4teB3\r\nSdIpU0qH1s/rNqDbVYHACQ3jMbYKLVQ3e/UPE5FIaYlJRuGKpZe2hfDXK4O7\r\ndkPqnuFou2MEA1VWw7Y37rNTCMGoQaX5ieQG9pMzalKWwFT/ZvMbZlituuSV\r\nUbzBlUZ8UJbaeSgwWcC5kxpTwbRc6BIcHqf4yQjwFHg2QYIJf20QTledZTLK\r\nE8lmkjs70pxwems+CXB7sSBSPhZmDUrdtp9VtP0xqrZYlYk6nd3PsD1GiNZx\r\ns7mj4WhSEz6pioVVNdsCoEpcrSkR2Kqd/2XVlngX6ia+rKGWaR/eePBwsQps\r\nEfC8CVJM1rmJVJyjy5qQ9XLRRbV8e/LNEPTmmDbENTxNhI4eR26+ZuMdU+Lh\r\nNJzLlE3hrDrQFy7rNOe393odvRnKScQgO1s=\r\n=NT/B\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "huzaifak",
+        "email": "huzaifa50100@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "huzaifak",
+            "email": "huzaifa50100@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05-word-counter-huzaifak_1.0.0_1672274170061_0.9135485571759625"
+    },
+    "_hasShrinkwrap": false
+}

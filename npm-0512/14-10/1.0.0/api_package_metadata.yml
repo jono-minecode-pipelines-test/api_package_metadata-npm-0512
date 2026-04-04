@@ -1,0 +1,49 @@
+{
+    "name": "14-10",
+    "version": "1.0.0",
+    "description": "",
+    "main": "npm.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "fs": "^0.0.1-security",
+        "http": "^0.0.1-security",
+        "os": "^0.1.2"
+    },
+    "_id": "14-10@1.0.0",
+    "_nodeVersion": "22.19.0",
+    "_npmVersion": "10.9.3",
+    "dist": {
+        "integrity": "sha512-KWcfbS5NHsb8rwHq6R51pcqIIq2iLi0Xm78TK4RSta9OkUo5DuiaiKyAC+FBl6dgty9/OFxj09NrhbTuTd3DWg==",
+        "shasum": "05729f390ac183abd139bee0cb416e68daa198e6",
+        "tarball": "https://registry.npmjs.org/14-10/-/14-10-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1031,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEYCIQCxNz1oz60kP5FHt+ahHNDe3S6RcAgvTzfApmFVfezJHAIhANO1MaeiVGfFXYcLdyttMegiXDzvdYxB4eTj4sfjeqho"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "santhosh2005",
+        "email": "damerasanthosh2005@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "santhosh2005",
+            "email": "damerasanthosh2005@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/14-10_1.0.0_1760431688623_0.922714084044431"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,97 @@
+{
+    "dependencies": {
+        "albosotwo": "^1.1.6",
+        "aslock99": "^1.1.4",
+        "aslockbeta": "^1.1.5",
+        "aslockdelta": "^1.1.7",
+        "aslockepsilon": "^1.1.8",
+        "aslockgamma": "^1.1.6",
+        "olboso": "^1.1.4",
+        "olbosoad": "^1.1.7",
+        "olbosoai": "^1.1.5",
+        "olbosofinish": "^1.1.8",
+        "olbosofour": "^1.1.8",
+        "olbosoone": "^1.1.5",
+        "olbosopk": "^1.1.6",
+        "olbosothree": "^1.1.7",
+        "panpon": "^1.1.4",
+        "panponcok": "^1.2.4",
+        "panpondark": "^1.2.3",
+        "panponleisu": "^1.1.6",
+        "panponmeikarta": "^1.1.2",
+        "panponmeliodas": "^1.1.1",
+        "panponneko": "^1.1.7",
+        "panponone": "^1.1.4",
+        "panponsaiyanb": "^1.1.3",
+        "panponsasa": "^1.1.4",
+        "panponseiko": "^1.1.5",
+        "panpontest1": "^1.1.5",
+        "panpontest2": "^1.1.6",
+        "panpontestv1": "^1.1.1",
+        "panpontestv2": "^1.1.4",
+        "panponthree": "^1.1.6",
+        "panpontwo": "^1.1.5",
+        "slopbag": "^1.1.4",
+        "taikadal": "^1.1.4",
+        "teaaet": "^1.1.4",
+        "teaaet-1": "^1.1.5",
+        "teaaet-2": "^1.1.6",
+        "teabang": "^1.1.4",
+        "teabusuk": "^1.1.4"
+    },
+    "name": "12wea",
+    "version": "1.5.5",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Sebutsajasu/panpon.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/Sebutsajasu/panpon/issues"
+    },
+    "homepage": "https://github.com/Sebutsajasu/panpon#readme",
+    "description": "all file",
+    "keywords": [
+        "tea",
+        "testnet"
+    ],
+    "devDependencies": {},
+    "_id": "12wea@1.5.5",
+    "gitHead": "eb08fcf026b6caeae61ebc1f8c859cbd52b2e2f2",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-658BMGlrDje2tt41VvmZvEE5ABZo38sK7xPmZnQ0l6u1dpD+paMK+2EW4/PrhtK1JLrvz2I3D6AxXGPXdtoihg==",
+        "shasum": "0d8c19d0935b2dfe8689fc70c7a0d25bfed931e0",
+        "tarball": "https://registry.npmjs.org/12wea/-/12wea-1.5.5.tgz",
+        "fileCount": 16,
+        "unpackedSize": 216524,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFPxq+9IC7as24jR3DsnsHz5OgkQ63ozT2WFeUYIEQt3AiEAv+xSSCabob3x5JkRwut/ncy9/gKmJF5Ex5URIquwnE8="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "sebutsajasu",
+        "email": "ridhosuryonugroho@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "sebutsajasu",
+            "email": "ridhosuryonugroho@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12wea_1.5.5_1715520337802_0.38974535591951787"
+    },
+    "_hasShrinkwrap": false
+}

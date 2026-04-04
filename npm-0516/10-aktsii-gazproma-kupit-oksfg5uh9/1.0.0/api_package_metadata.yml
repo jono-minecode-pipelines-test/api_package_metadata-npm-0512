@@ -1,0 +1,46 @@
+{
+    "name": "10-aktsii-gazproma-kupit-oksfg5uh9",
+    "version": "1.0.0",
+    "description": "10-aktsii-gazproma-kupit-oksfg5uh9",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "10-aktsii-gazproma-kupit-oksfg5uh9@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-MQLGe4WVRWopvnOQbHKjLBQJnki6qCcYO2gk8VnDbMjHjsm2abQ1eiEJ5znhF/LAhaE83ZXcJeKBxlYFNCEEkg==",
+        "shasum": "44ce15e8c2f88415fa95307f1eb6f0b6dccf74c7",
+        "tarball": "https://registry.npmjs.org/10-aktsii-gazproma-kupit-oksfg5uh9/-/10-aktsii-gazproma-kupit-oksfg5uh9-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 7493,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHWX/hJ+17je5GWY2OFQ6i2BGPHGLfAuwbh8bdru118XAiB9nkFphBpmNZRSJtL2U2rBeSCaS9tlx3eXGQ3dUqI4IQ=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxByACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmpn0hAAlyQNFx0v5tpnPTDYgBe1SBH6sbFUsPMhMbdlFh2Ar867PnsY\r\n2IIzoxuWpSccc++bb6tAVTyJ661sMUWkjx92r4GoHjxyEK6PeBtYY7NvBj+/\r\nAoxCCZ76UvCnu/F9j5q2s0wpEMW4bW6MRDA78n2vwSVPU4L4NSlW07+zrD+W\r\nCkwNkJdvwNjvi3oVR9cbt52T1IjmKLJeilWrulePkyIfPuUQeKemUes02liN\r\nZQ/As8aCEc+R4BnvyxbajAbrUy/DfOYhJn9YjEgO0EBiCD8UASoiF42HzNVh\r\n2+DzVsOx9f3xe3tvoVcGUTwa/aNaMF6TCnWKX4dG3riKjrQcGIGfEbHwWQdY\r\nZJWYA6Eo8F/LHpmBhzDlGrv9AWEyNgzEt4CLKCS6srAQ6F+YB8V00ydTWjby\r\nf6IVIfuR2+PpCY6XSbHYIf5Uk9yj6Yhykc91Z++l+yA3/7b4rxhKh9Nlc9On\r\nGZK3Fk3NjKGG79JzEVMT4sWLaQUMDF0BjryLOW3lalW64UZOEf9JOa6zO9AN\r\nyN11Berh3Yi92XRJpjh0C+aA5HjNBVkVHlcLLxJFkTIRQ/TI1C58u4mHwq+g\r\ncwpjY8tfFQjXbrcGHaq9tRtQC5AuaBQyv+fNx50RFShFOmOXF8mTT+nZDvhf\r\n7HZcNHn1DQqv6MFikSF/HW+1s1/2GDPLbFQ=\r\n=SfSm\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "isjiftxjldtk",
+        "email": "isjiftxjldtk@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "isjiftxjldtk",
+            "email": "isjiftxjldtk@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10-aktsii-gazproma-kupit-oksfg5uh9_1.0.0_1682116721818_0.9889448505562364"
+    },
+    "_hasShrinkwrap": false
+}

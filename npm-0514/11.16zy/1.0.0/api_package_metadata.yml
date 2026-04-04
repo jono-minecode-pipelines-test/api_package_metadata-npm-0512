@@ -1,0 +1,44 @@
+{
+    "name": "11.16zy",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "11.16zy@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-eY832a8yBwERJmyUokSow6Q45qsSAMBzxM7j5lXSW+rvGE5U9yu7xkKVeX0o5fAbWZDg/EcDqlSP61FZR+JVbQ==",
+        "shasum": "f5dd7f51f61c1f66a5a995fb6c250e76012cb7c0",
+        "tarball": "https://registry.npmjs.org/11.16zy/-/11.16zy-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 526,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfsmZLCRA9TVsSAnZWagAAq/sP/06z+XFmAVkSv6GdGxMN\nCyThPdcuKpZXhk+g0xH1rgnJ9aX3yRZIf0ofLS+ryRJBIZsfSmMFoOM+5Ulv\n6czzdm4YpbzC2EiyrBUqJZOcsXJgf3ZckzRDssIxXOf3e+iw/dRuiyqyE4J7\nrtw/hnMJD+nbsE7uZKww3GYk3cPU22MiVd9MckT5UXKItPRqKKIh7VwAyc9c\nUU046eFXf1bJYS9GEicobOu2a7EzaFpsex1HglAKYV1Ksq+RvFxuG58SDrf6\nHsJ48hPyB3206iZdPCshl5/uLvcUqqPREIP9+Su+aUnt4zQEnS76hfn+e7eS\nxL3iDebik5Uu57DtSrbcyJw8dcMee0ruSsAtdLBq9HQDqkDz7EfydXpoad6G\n4EPV8BmwDv68knlhsYBtw0XikzZXLZ9Qx02NxOAA9frR84RmAtZU0/lcr6qM\ncZ/iK7bEuALVC/qaxe/K4XD2HRj3yb1bhBDNxMZw8v8YgJTOfe17cG06xl8j\nNt85wTWm4YUv6dWhm90piHWMUwGRvn88NQgvPC22RDqsKGF1mPsjL9/n0B2w\nu/5kkUE3oj67DSCyww9ml0WvlLUELuHCgtSENz9oxsWXxyViy+k7LoLJP90x\nDpv08jKTaWOn6jq/D39OdXe9bsHw66RRv/+1G1sp3itXZROMMSEJrx2BDpgo\nDQ5P\r\n=doxQ\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCItPohoUGUtUT5R9KfX+DGUzWyosKzwucnnAUvlw+0awIhALUMp7DetjSYXTxgeVsiilzDYzXS6G2B4yxpH0N+eJ/K"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "zzz...npm",
+        "email": "1755084212@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zzz...npm",
+            "email": "1755084212@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11.16zy_1.0.0_1605527115489_0.5860035524978253"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,59 @@
+{
+    "name": "0scar_classm_ezyw",
+    "version": "1.0.1",
+    "main": "index.js",
+    "dependencies": {
+        "mcp1": "^1.0.0",
+        "mcp_02": "^1.0.1",
+        "sum-huukhoa": "^1.0.5",
+        "sum-huukhoa1": "^1.0.3",
+        "test-airdrop-khoa": "^0.1.2",
+        "test-airdrop-khoa1": "^0.1.1",
+        "tong-huukhoa": "^1.0.4"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "mcp_02",
+        "mcp1",
+        "sum-huukhoa"
+    ],
+    "author": {
+        "name": "mcp_02, mcp1, sum-huukhoa"
+    },
+    "license": "ISC",
+    "_id": "0scar_classm_ezyw@1.0.1",
+    "_nodeVersion": "21.7.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-q3QV3V/kDBoD5hEm5j+iJbtrWjPmrxbxnr5oEsD+qEtBrKXdg/zNpk0QUcZiK35Ndl2Lxv4pbMoNJczkJJ5U1g==",
+        "shasum": "6642a516432458dba5e7218ecb70eb84410d1675",
+        "tarball": "https://registry.npmjs.org/0scar_classm_ezyw/-/0scar_classm_ezyw-1.0.1.tgz",
+        "fileCount": 32,
+        "unpackedSize": 6593316,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIG7iQg42Sv2Vral/nAka6Yb4dgL4LZBPVSCtEM1PEHAQAiEA+0Ufh1PKdcSX+d2laH0hR7pX16cQOa2b0UvDsEgWXog="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "doanhhy",
+        "email": "cuongqtm1993@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "doanhhy",
+            "email": "cuongqtm1993@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0scar_classm_ezyw_1.0.1_1718708470369_0.09208758764078095"
+    },
+    "_hasShrinkwrap": false
+}

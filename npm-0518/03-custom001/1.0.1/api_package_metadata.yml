@@ -1,0 +1,48 @@
+{
+    "name": "03-custom001",
+    "version": "1.0.1",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "03-custom001@1.0.1",
+    "_nodeVersion": "14.15.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-Y45RMH4Q8gS23iGOrZ5+XH6MIi5yWwUBZxE1FFrM3nKWUO2b3nivsEjMCsL74H7EULQ3rdv7qpMVHlUJWwq41g==",
+        "shasum": "7b60016ec9d93c81a021189bca8f696a5e36e8e3",
+        "tarball": "https://registry.npmjs.org/03-custom001/-/03-custom001-1.0.1.tgz",
+        "fileCount": 3,
+        "unpackedSize": 523,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDZ1in4JqUhLf1Si4IdQFGgxaMt1OkZ4jULgJZadVapEQIhAMtqdLymzlnXzpeeVhNQQfRD2P4mou3Qz9lGozHO2zCJ"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi17SPACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoLjQ//URPjhfzkSpKyCJigqAXqCIApNp8Aqdm2c2BPTfPoSF46bivW\r\nkAJow/ARVgtn6hMxZmspdppkBmNhAB2c/YPnBj27SRjsJbSztfqabZCygyBP\r\n6wDp1YQ3Y5xvWhCAkKheiFOMs9GcLvti0sARa0QCMNqPNRaNy7Z/bRb8Ev5i\r\ngvLleYlKYv1H1ptluDsklYoJj0bnF3KWBJyy3tAqafF3H6zLEbqfn0bZspT8\r\naQw3nHAefKlizxUqQnyx8tDH/4dFlxhk+rc7GOMCBGIVNg7o+EoOI6wSdC+y\r\n6+ozyZrTesdaoV5pJGSJv9QB1DZVuwtzZCtnF4O1oanjI1iVD6W5KghRYKiQ\r\npmr7Xd1zNly6AMfikEwLcLTEsakScB7YlWb16r58wkI/HApeI7EtHCt0TtHD\r\nDzSJwmU21QV8WZv/wvCh3jrr4YPNK+HJPV6f1QF3qNIQiUqnYyAgS6nMHwAp\r\nWPwYv0fEvNiSVddNNFZ688gnRrzLxGeSOPUrraZFdux+S5h0Qg1mZQ99Ezbk\r\ncoO7gqA86VnM9OqHsL/7jl2XoceBWfpZuTp2MOj8v05N90BZU3EmKJ0tFxp7\r\ny/BHmMBGJlw9rkoykNp7fWlNOaL0oSprJr+j2HMyF78BIMyYBt32LmmIMxE9\r\nxnRpAnYMu/5OZr1mgh5Z9yATdDIjBgsOUZw=\r\n=NyWb\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "fish_cat",
+        "email": "2228335388@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fish_cat",
+            "email": "2228335388@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-custom001_1.0.1_1658303631024_0.00741271880229144"
+    },
+    "_hasShrinkwrap": false
+}

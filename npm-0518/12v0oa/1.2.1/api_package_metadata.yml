@@ -1,0 +1,45 @@
+{
+    "name": "12v0oa",
+    "version": "1.2.1",
+    "description": "12v0oa",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "jameswright53m2"
+    },
+    "license": "ISC",
+    "_id": "12v0oa@1.2.1",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-yy93aK+cXPNuZ/wg96Q5EHKMJB6UsmxXVWvgWPSdhpqhQnz0p3p74P+E69Rgqol3ITpl9jLFN5DPMROWGuC0Mw==",
+        "shasum": "03e70215f45add8fc531c933fb05a0b3ce212cf1",
+        "tarball": "https://registry.npmjs.org/12v0oa/-/12v0oa-1.2.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 910,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDLPWJB8QsWzn/z5lM5Nv4kCa+TN+C6nh1H1+I3YX/LnAIhAPgnr9FX572g01iS/7/EqNkueEBynaRjVkXWFVWvBfy6"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jameswright53m2",
+        "email": "jameswright53m2@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jameswright53m2",
+            "email": "jameswright53m2@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12v0oa_1.2.1_1683484496204_0.53076065869025"
+    },
+    "_hasShrinkwrap": false
+}

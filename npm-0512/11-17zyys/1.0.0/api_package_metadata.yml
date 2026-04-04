@@ -1,0 +1,45 @@
+{
+    "name": "11-17zyys",
+    "version": "1.0.0",
+    "main": "copy.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "_id": "11-17zyys@1.0.0",
+    "_nodeVersion": "16.13.0",
+    "_npmVersion": "8.1.0",
+    "dist": {
+        "integrity": "sha512-xsWR/X60W5VVdg1J1AFq9MZMUWpYzGCZt//eHkWkJd8qaIgz82Ksb2ixhZdMzE1+imKXPmjxz0Ijxr10wRMK4g==",
+        "shasum": "ef382d7b5beefa58f403f97dd6098370b8b30612",
+        "tarball": "https://registry.npmjs.org/11-17zyys/-/11-17zyys-1.0.0.tgz",
+        "fileCount": 9,
+        "unpackedSize": 4924,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhlPtoCRA9TVsSAnZWagAAGbMP/A8MABtAfwwyo+enV491\naWD0TFrJCpfSKsMaeD3oSPZi9fC6qwddjsaCUw1NcKw3tNLZT4az4pEK7PWC\nBhcVbsZhmQDIHgjX0nY9lZxlYrn5gY5zodE3kZuuiM56nK3j+8Q9QpIrwhwK\ntYXHsq67Gb7gYW90mfgWFeJ7Dq50l2sfGIMjdVj8JpGbXGMrHgZgkDlQQ6zP\ndm8JJT/9GkDjSXqzW+0bWZiLpyKn2rKlyZwiVrGkkDqFLRfPyXrkbUHfuo2v\ns3yf2gyRlQWVS0+MlQLrydgHx05otKO6kj8qnWkwxev6Vei+CB2ogy3rc8jK\nB4tyxWjXa+xll5A7M230H+V3SXfWNSl0mfFA21s9v8jjSOKWKQOGwg6zC0Cf\nikXVbN/FSFD6HeXxpW7dzh/U9H/2rZiIz516NLjiYQaGwp4fpZddSTPAdFwh\nXKDPAKf2BFZnAs8QTNWRqUQOOYLeR3vwidzKKGFkwVVc9D+W43yHorGKtBzy\nxk2JOGZJ4Ocw3D60z/1cae/5OgoSD6l+7AondE+pkgacTPKhb0+d16tdVhA2\nohGYzprTMI5CTM0lLiUZZaB9UcrN5OeRusbUa4C/bWx68VAa/q9EZgeM3AA/\nBiev+uaX8xMAyDr7oqH74IdRlzy+M6xL4LoXHnb5O9ARdACiI6y9WLqxu7ak\nFzGr\r\n=iVYQ\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD3LdYvFe6A3YUaaTZi8EYJPsJg776RMdeAJL4gYuMkYQIgCjmcfka0DTqV/y53EZVmqED71R1zXnO8s9aTqIbVZaA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "xuyibo0815",
+        "email": "1847008768@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "xuyibo0815",
+            "email": "1847008768@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11-17zyys_1.0.0_1637153640197_0.8812218984697726"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,44 @@
+{
+    "name": "11tqbf2dy1at",
+    "version": "0.0.0",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "11tqbf2dy1at@0.0.0",
+    "maintainers": [
+        {
+            "name": "happysimplefish",
+            "email": "happysimplefish@demudo.org"
+        }
+    ],
+    "dist": {
+        "shasum": "57a60514962c1025ea54af98614e52180658578f",
+        "tarball": "https://registry.npmjs.org/11tqbf2dy1at/-/11tqbf2dy1at-0.0.0.tgz",
+        "fileCount": 2,
+        "integrity": "sha512-UhUwSlki6vjzpp3rkmRS86PFTX2wRn8659DGqvo415eeWr4qzzTN5J20F76ksInU9fnwtKksKdT+pqo0n9XAiQ==",
+        "signatures": [
+            {
+                "sig": "MEYCIQCpCMz6BnTNv3kj3tCo4Ku4VzsALAwwnPJFPrNi26Q6xQIhAJsQNs+cWN8gWAxnLcFCHaLCD7bTGIxWIj+bjuZIKuyc",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 2462229
+    },
+    "main": "dict.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "happysimplefish",
+        "email": "happysimplefish@demudo.org"
+    },
+    "_npmVersion": "9.8.1",
+    "description": "A library to load encoding dictionary data",
+    "directories": {},
+    "_nodeVersion": "18.18.2",
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/11tqbf2dy1at_0.0.0_1725840006833_0.3514240580013288",
+        "host": "s3://npm-registry-packages"
+    }
+}

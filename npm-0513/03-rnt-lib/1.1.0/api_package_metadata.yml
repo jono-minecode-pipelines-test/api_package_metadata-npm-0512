@@ -1,0 +1,46 @@
+{
+    "name": "03-rnt-lib",
+    "version": "1.1.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "gitHead": "739473c66bf8b899455265c7cd3edd8624203441",
+    "_id": "03-rnt-lib@1.1.0",
+    "_nodeVersion": "16.16.0",
+    "_npmVersion": "8.13.2",
+    "dist": {
+        "integrity": "sha512-JhxEzTlsJc+keT3Nuy7YfxLSHSr4STpwqvQyDojcgTdQVWBLLIe+U7ucshLvC42B7dWWAM829/RDsAC5CROpDw==",
+        "shasum": "af7f509318084197fb7a3b0af93eb2f9d1c89f2d",
+        "tarball": "https://registry.npmjs.org/03-rnt-lib/-/03-rnt-lib-1.1.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 353,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAalHRzHqg9Rvr96Uib4dwTg+WqYRhFdxm9p+WB4IJwwAiEAkmALnDsD5AGidB2uKQmC5zzVOxoF6RqcTjF1+altj1c="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJi7hbYACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqjpA//TByQAt2jgdp9dpcgtb7e2O6hJs/I5mj38Ri33ci15oB9aNLx\r\nc2RRkW35iMf3oedLDxRRP2A2+Qyu1lrp/UkhDsoUoyAb4T1mXRC7848KPhqP\r\nk2jJXaxuAql+4FACCoJP5t0wg+zKOpgFyCK3mDrWv/P6XNQK53R4IfiTZmaJ\r\n/H4VjDqBS2PdW3QaospOi78Aohh3oqdXFkyi9ethejWM7YVS7YW4nMvpLcbM\r\nwPt/lzUPVqaRIEkFAfVO0Lo++EwGDbTw9+fiorUSH9suGrL2kpAG5Zo9C7t1\r\nUI98SgjmK3KKzPmXA+Lkic42ZqZRub/YUGyEhVxK+ZonX/0ltz4gPTScFCL6\r\n+c1Oc40258rD05U38cvsMn+7N9TDn+7hJcqLfM1tyoswfj2hh37ntdxUYFuH\r\n3ihnNV1hkfeYRLQUdINt27AjTkDjvXWk5ZHkI47DfLajMJwg/ZWDtGvFiQLS\r\n3AzFFKpcmQGk6K4Z37lcYMr5T3poR1qD6T0wCOjbjzv9l3zE+KnUA4ENZUOf\r\n+ah8MvMqhlYQ2XIG4almKZ4BEGBUl+eFA9tU8nhKJobon/iYUGCJtu/vuECy\r\nLzL4gQjXDH5pC5jL6JBCW2rqJ6LEDdY+sh3v3zzcpoV2hjJCvo+jldIa5yXH\r\nkLw+JZwsZratwtS6Is8e2tPzn105OpQb1gU=\r\n=JUqe\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "rianto-rnt",
+        "email": "rianto.rnt@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "rianto-rnt",
+            "email": "rianto.rnt@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-rnt-lib_1.1.0_1659770583961_0.6134424378009196"
+    },
+    "_hasShrinkwrap": false
+}

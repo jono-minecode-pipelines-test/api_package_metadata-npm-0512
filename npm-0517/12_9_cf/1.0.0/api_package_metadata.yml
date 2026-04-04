@@ -1,0 +1,49 @@
+{
+    "name": "12_9_cf",
+    "version": "1.0.0",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "registry": "^0.3.0"
+    },
+    "devDependencies": {},
+    "description": "",
+    "_id": "12_9_cf@1.0.0",
+    "_nodeVersion": "16.18.0",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-hRd/H2tJBzRTjDPirwkKFbu+4RS1iizBdaUCdyq5rckHRCeOGZdXjDjssqf5WOvT1HppjRN9XHfzM090MYdsMQ==",
+        "shasum": "f81070da0f35a56b66f34bac00135ed61eb62292",
+        "tarball": "https://registry.npmjs.org/12_9_cf/-/12_9_cf-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 674,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIEvXqCWWUjve4CnDllQienQv9FxihB793QHvdwZkIo60AiEAzuprvSaMzvxZZaBztoUFjcqPVGeBIRMx7o2NF8c3x/k="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjkxKyACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmqpGw/8DhOuUqv4cH3Pgic8ID8DtM2aZiXh7XhFVWqwZVctAqr3IA6u\r\nGwHgSNcnN/cenxG8B3qSLYM52r8PHeaPtaD4aK/6i98s/oW6YwruNehs8eVa\r\njBByYNH/m2xsbr71pw+PIEweJbWacfBVV59CK8THAmugYcVw68gUhf9y3K/o\r\nnvtsl8N65+1q46+pi44bRsaBB9t2rsOPdbPkeqSWKaKF6TZfjzBzWiZxUdji\r\nzDYTJW5Fpkcft9E2/bRGR0aq90deYyFD8yvcipt2tF5glRAdQj8xwHSD+Ehp\r\nyj8vK199G5vkhyMSUP+c7JCS0oK56TcW19Wwz9ElehtTbNm4EcYf9YpzWkai\r\nfYJ4knnsOCfyRHemUqYhEytAgYHA1LV0vnMiS2P06NV46wQcPYboZ3Ho2y6W\r\n54sCEi27M+OHhFoTay95k44NCX1nlD45s9+WmKvWGe21lU+X5KrkkaMkxRVt\r\nScsqqIuLWN9N9283x09OXtOMpiLtbf95f1uu80emp6/4MT2qYJeJOXl/Emae\r\n3C/5TkWa1XShnYYdkVGIZz044HeV4qg1WlRlBj5HbtKBebZFHrZNYaMQL/NM\r\nalcCN4ogBlYu9DgBVWzAP1vYFVC84V706Fmj9CzxgciMQVnJDXI51NUCaDUd\r\nfk1wKVA9EW2YYPxT6BqZSiEzCS3N1tFIAwE=\r\n=fzRq\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "chenij",
+        "email": "1945059072@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "chenij",
+            "email": "1945059072@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12_9_cf_1.0.0_1670582961797_0.9498588838279172"
+    },
+    "_hasShrinkwrap": false
+}

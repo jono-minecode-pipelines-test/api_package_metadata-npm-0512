@@ -1,0 +1,63 @@
+{
+    "dependencies": {
+        "calulator_common_solution": "^1.0.0",
+        "chalk": "^5.3.0",
+        "chalk-animation": "^2.0.3",
+        "inquirer": "^9.2.9",
+        "typescript": "^5.1.6"
+    },
+    "name": "03_todo_list1",
+    "version": "1.0.0",
+    "bin": {
+        "03_todo_list1": "index.js"
+    },
+    "main": "index.js",
+    "devDependencies": {
+        "@types/chalk": "^2.2.0",
+        "@types/chalk-animation": "^1.6.1",
+        "@types/inquirer": "^9.0.3",
+        "@types/node": "^20.4.5"
+    },
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "A"
+    },
+    "license": "ISC",
+    "description": "A",
+    "_id": "03_todo_list1@1.0.0",
+    "_nodeVersion": "18.17.0",
+    "_npmVersion": "9.8.0",
+    "dist": {
+        "integrity": "sha512-YlNMu5S8/f2lgEqYQUGFQf2eWCrVZZlGrVX7iQLoZIXjxJBbGtCvQd4FMQf83XnAbWrZNAmmINd42FoxxqQrqA==",
+        "shasum": "0bb23b093a80d1ff9f0b66c9e4612e3e89e56926",
+        "tarball": "https://registry.npmjs.org/03_todo_list1/-/03_todo_list1-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 17006,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCW19BqyGGASqeaBe4FPBe+QvdRgw1ol8XARbGdz58FVQIhAPZhW4Z4vQCB7nXDHPxvMsgLEVpPvFivWIwIr3dJqEye"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aaaaaaa00111111",
+        "email": "faizanoleka@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aaaaaaa00111111",
+            "email": "faizanoleka@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03_todo_list1_1.0.0_1691588077308_0.4929501338213942"
+    },
+    "_hasShrinkwrap": false
+}

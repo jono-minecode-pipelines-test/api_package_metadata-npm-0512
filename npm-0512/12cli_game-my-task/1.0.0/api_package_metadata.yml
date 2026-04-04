@@ -1,0 +1,57 @@
+{
+    "name": "12cli_game-my-task",
+    "version": "1.0.0",
+    "description": "This is cli based game",
+    "main": "index.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "12cli_game-my-task": "mainfile.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "12cli_game-my-task@1.0.0",
+    "_nodeVersion": "21.7.1",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-2wqekEVwCrQ6bZ0lRNRwuT9zlDTT0BxfldaDhtkqrNxsHsIvoMNvbnckGSgG/Ze45qhQR9b6uvsRoQR57rcigQ==",
+        "shasum": "c287d4dde34d847c53639c4536da02ceb9afb010",
+        "tarball": "https://registry.npmjs.org/12cli_game-my-task/-/12cli_game-my-task-1.0.0.tgz",
+        "fileCount": 10,
+        "unpackedSize": 18746,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBB+XJRR0Y6NsHkgU49cSRWMB6asJSFSVPP1GL1Q05+eAiEA90XCqJvuKit7nWt+yyBWZhiDTVkeTfGgea3eY/ApdVw="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "komalshah",
+        "email": "komalfareed93@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "komalshah",
+            "email": "komalfareed93@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12cli_game-my-task_1.0.0_1711833549797_0.4692852894470505"
+    },
+    "_hasShrinkwrap": false
+}

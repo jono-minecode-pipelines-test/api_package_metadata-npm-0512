@@ -1,0 +1,72 @@
+{
+    "name": "0xquanta",
+    "version": "0.1.0",
+    "private": false,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "react": "^18",
+        "react-dom": "^18",
+        "next": "14.2.3",
+        "nocturndao": "^0.1.4"
+    },
+    "devDependencies": {
+        "typescript": "^5",
+        "@types/node": "^20",
+        "@types/react": "^18",
+        "@types/react-dom": "^18",
+        "postcss": "^8",
+        "tailwindcss": "^3.4.1",
+        "eslint": "^8",
+        "eslint-config-next": "14.2.3"
+    },
+    "description": "This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).",
+    "main": "index.js",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/0xGery/quanta.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/0xGery/quanta/issues"
+    },
+    "homepage": "https://github.com/0xGery/quanta#readme",
+    "gitHead": "40405d26fd614593fb3490a2663a6e456cc2e48c",
+    "_id": "0xquanta@0.1.0",
+    "_nodeVersion": "18.17.0",
+    "_npmVersion": "9.6.7",
+    "dist": {
+        "integrity": "sha512-J0yxVn4MX5Kp1oUR6DYJhMt/SugMpoMTG53JSluWve9DrlpOqH21FfTsLPydXBTeBoESCMVMN0vorptHFDnPQA==",
+        "shasum": "d1f079c109631792acf29fe4c66c88e7d54b166c",
+        "tarball": "https://registry.npmjs.org/0xquanta/-/0xquanta-0.1.0.tgz",
+        "fileCount": 13,
+        "unpackedSize": 38422,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHnduiD2Nm3cHW/94dWqRpW7klmhRtAEpgYERFG0FMZJAiBQOEXwwJGgm4BZ8h+qNwzEyd57QZBXroxewxiAB3F0Cw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "0xgery",
+        "email": "0xgery@proton.me"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "0xgery",
+            "email": "0xgery@proton.me"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xquanta_0.1.0_1714971271517_0.14980547156482338"
+    },
+    "_hasShrinkwrap": false
+}
