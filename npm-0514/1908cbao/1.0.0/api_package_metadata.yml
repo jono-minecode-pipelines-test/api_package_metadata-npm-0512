@@ -1,0 +1,43 @@
+{
+    "name": "1908cbao",
+    "version": "1.0.0",
+    "description": "```\r npm install 1908cbao\r ```\r #\u02b9\ufffd\ufffd\r ```\r var bb=require(\"1908cbao\");\r var mn=bb.sh(\"abcdabcd\",\"a\");\r console.log(mn)\r ```",
+    "main": "02.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1908cbao@1.0.0",
+    "_nodeVersion": "12.8.0",
+    "_npmVersion": "6.10.2",
+    "dist": {
+        "integrity": "sha512-/zaFJKf7zDYGhJsWd6VNvm+qWy/LFP+iIt2n0cNjsRRcgdeVSiWyzXftBH/trsftEuJACdF7pubp01GaLjamoA==",
+        "shasum": "c6053aebb25f9db28c2b0acd5ce84596423411ac",
+        "tarball": "https://registry.npmjs.org/1908cbao/-/1908cbao-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 702,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDIw7Qh81Nm8BllsTyIvDC75sg7tp3ZYGLd9Pee4+iAQQIhAKm29woZVm3bBOz/CyWeUFh5QvW8x8dbphSO+ifvJfvF"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "weiwu533422",
+        "email": "1095370701@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "weiwu533422",
+            "email": "1095370701@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1908cbao_1.0.0_1634610423880_0.3930998635553107"
+    },
+    "_hasShrinkwrap": false
+}

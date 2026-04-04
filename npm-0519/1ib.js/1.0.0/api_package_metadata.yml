@@ -1,0 +1,49 @@
+{
+    "name": "1ib.js",
+    "version": "1.0.0",
+    "description": "Just import one javascript library to save everyone's time.",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "@1lib/javascript": "1.0.0"
+    },
+    "author": {
+        "name": "kingcc"
+    },
+    "license": "GPL-3.0-or-later",
+    "_id": "1ib.js@1.0.0",
+    "_nodeVersion": "15.12.0",
+    "_npmVersion": "7.6.3",
+    "dist": {
+        "integrity": "sha512-UkZmtuW74Kmj04ZD88VjnyX47dOlysVrjhxS218mo1ahwCftYu+beAP3sjrFTLvUVY0HvlxpECTY6MsRdBgW1Q==",
+        "shasum": "1d9705e7b7f8b9b22f89558204df4761d61d70c5",
+        "tarball": "https://registry.npmjs.org/1ib.js/-/1ib.js-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 370,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgf+KdCRA9TVsSAnZWagAAdboP/1vOZIGy5lmc6ZZHgjGM\nnxgWx2MU0Ebt0t/usz21OyuaoMCYjRIUyRiKRkLa10rxRawUpbO8BjCCHH0R\nEF1LxBRJz0bJKbBhABSGRaFcLz/48qLnfnAddw/IM0ZF2tNwbD7/EhodQcKm\nAGtDXEF1mpcBY8unWBQoVOvM3ohoOy7/TFfbVERQISZf1faOgOTElVj8bxqB\njmNQZbh/GRdzEwO2AidevNBI48h2qTL2+AkuQ1P3aIgCNdWiQIsfTQWrSlDh\nhitUf5HytalKq56StDo3BjpS4h4HGNnT4r2M9CFDxFu0y67LKR5zJiQE4v9G\nnUisBimVT1cU8NOa03cI96Rh7Esd3BZPUrjpv3YqAPU8LuVUtVMKxVkm8sa6\njNgnEGnuFoeSsLnJtsKASZiNYpoTN62ZyWl3vzWElS5ZbKjB7VkJJzIRPSu8\nV7ROh0OT3P1suyKve/grD3CPFFy7ObkHxLD99Mz3qdlzB7aB085PxKcaN9i/\na65ZkXPQozY8hvHspZ0c/24fVw2m36l6sDq8qL/yXuMIcX2Dk0dC+wH9LxKs\nS2AnCqNXRYqMgZ1y/4OgDLDWX+HDnXnwnMYHAqVOgczqq9FmQWKtMxbK4UvS\nlxnpKiwsEqe0mhp98f0w4f1VtxCjzsInodgGvJh7YyNWrzIhTpVLuHkGShN7\nkRg5\r\n=8Qff\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIBrWGTDHondifR0curX5QtpIEkw9pS0vF2KCKR9eLfhUAiEAoHJROagHXTqErfuTtz88gUQK23tnLtHO+eheGzMBBQY="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kingcc",
+        "email": "laikinfox@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kingcc",
+            "email": "laikinfox@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1ib.js_1.0.0_1618993821205_0.907119659425381"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,106 @@
+{
+    "name": "18331166003i",
+    "version": "0.1.0",
+    "private": false,
+    "main": "index.js",
+    "author": {
+        "name": "zhs"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "@testing-library/jest-dom": "^5.16.5",
+        "@testing-library/react": "^13.4.0",
+        "@testing-library/user-event": "^13.5.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-scripts": "5.0.1",
+        "web-vitals": "^2.1.4"
+    },
+    "scripts": {
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "test": "react-scripts test",
+        "eject": "react-scripts eject",
+        "storybook": "start-storybook -p 6006 -s public",
+        "build-storybook": "build-storybook -s public"
+    },
+    "eslintConfig": {
+        "extends": [
+            "react-app",
+            "react-app/jest"
+        ],
+        "overrides": [
+            {
+                "files": [
+                    "**/*.stories.*"
+                ],
+                "rules": {
+                    "import/no-anonymous-default-export": "off"
+                }
+            }
+        ]
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "devDependencies": {
+        "@storybook/addon-actions": "^6.5.12",
+        "@storybook/addon-essentials": "^6.5.12",
+        "@storybook/addon-interactions": "^6.5.12",
+        "@storybook/addon-links": "^6.5.12",
+        "@storybook/builder-webpack5": "^6.5.12",
+        "@storybook/manager-webpack5": "^6.5.12",
+        "@storybook/node-logger": "^6.5.12",
+        "@storybook/preset-create-react-app": "^4.1.2",
+        "@storybook/react": "^6.5.12",
+        "@storybook/testing-library": "^0.0.13",
+        "babel-plugin-named-exports-order": "^0.0.2",
+        "chromatic": "^6.10.1",
+        "prop-types": "^15.8.1",
+        "webpack": "^5.74.0"
+    },
+    "gitHead": "4943c9e80620cf6f3b5870c93e71e3cdc27a24a5",
+    "description": "This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).",
+    "_id": "18331166003i@0.1.0",
+    "_nodeVersion": "16.2.0",
+    "_npmVersion": "7.13.0",
+    "dist": {
+        "integrity": "sha512-/KarkUcRgiTmUiD6LcM6eVSke4n5KwjHeH7BUgofJR8toNtjwSg0evHhzSFlGMCmSpqChJhKyL7Sq355WGvORw==",
+        "shasum": "57cd96abac22a8ce5f65e50fe5f507403b9e5d6b",
+        "tarball": "https://registry.npmjs.org/18331166003i/-/18331166003i-0.1.0.tgz",
+        "fileCount": 36,
+        "unpackedSize": 67994,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDrsXvQ4caI9qKnLVWL+4jdGY+xEyRZ7tsVC2kO3Sx+rAiBwZulN/sldvLLd3jjP19PnQnCXk7xGSN2ttufEm8jh+A=="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjPTgUACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoYjQ//WUavccTyyIl8Y6yieEm1hPQ+jBHRE/tUQWmdgafWs3Grslyt\r\nJcYDbeyUepWTzUQrEBYTlxLQyTrfLaOz8jX+30mr3nFkNagp76vhHiTqGcmK\r\n0xyXD82XBUjazOhaw4S17EMDD9MoizHXOKBNzLyELf9jgBrmh0DASBD+h04D\r\n63sErcyD2CCIRdXdcrHAqfk/pWR9A/Ud48kDm8ayVDoYaKoqeVVrkxgLpGOo\r\n9V1EzL4uNT5kFEPVyn2rLqICyt47/CeGiWPwWXTgmmf/qDlsc55nK7aDWwle\r\n3tUSgL5Vhnm4Au+FH2D9hzhEDoNb781wm2PGM70Jm0QQ8ZOYk1lXJbuD3AZk\r\nCVqVwC7K/VTaF5bvwc+4ictZZkqjXHPY1/La35vgEb5cth6CfMCRCkZVg1SC\r\nlgY6UGA7a3IQiN60QFyBBBY1L7zNftLCJhJ2kdAuNTU8z6Qh+2HW/+bDpreL\r\nQzgYWLaQdbkZIqDpe2iN1xHbznRhFZMUEDIzRmivK2dA2Cqu8eW3UYJAGxFS\r\n5OeJGiyeC6s1QN51uE1/lno372ZS94hTeFELvs6HmBsV+ECGd9zmruuwKAsD\r\neSo5MFFYIPvhBHsb6J8TjmROTygJzC/FqRic8ZKM6LL5Ti6YwLymXIzuR4U0\r\n/QNSp3HySfXb9h2Tjrwo8E0wNs/ERNyLuo8=\r\n=PSIk\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "18331166003i",
+        "email": "18331166003@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "18331166003i",
+            "email": "18331166003@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/18331166003i_0.1.0_1664956435853_0.20117034447953408"
+    },
+    "_hasShrinkwrap": false
+}

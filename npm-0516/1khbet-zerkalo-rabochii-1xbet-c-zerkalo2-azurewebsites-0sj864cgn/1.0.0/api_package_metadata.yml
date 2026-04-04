@@ -1,0 +1,46 @@
+{
+    "name": "1khbet-zerkalo-rabochii-1xbet-c-zerkalo2-azurewebsites-0sj864cgn",
+    "version": "1.0.0",
+    "description": "1khbet-zerkalo-rabochii-1xbet-c-zerkalo2-azurewebsites-0sj864cgn",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "abngn"
+    },
+    "license": "ISC",
+    "_id": "1khbet-zerkalo-rabochii-1xbet-c-zerkalo2-azurewebsites-0sj864cgn@1.0.0",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-eF2eAIu2go0t5KDUeO68yw3+m1AoObzUX1dB/z594n49oaRqHpK+9kFBbptHDyOrBcgHqM30fqmO05Qv5wMD5A==",
+        "shasum": "838c4b1a36ab424282db48808343e3a1701f627c",
+        "tarball": "https://registry.npmjs.org/1khbet-zerkalo-rabochii-1xbet-c-zerkalo2-azurewebsites-0sj864cgn/-/1khbet-zerkalo-rabochii-1xbet-c-zerkalo2-azurewebsites-0sj864cgn-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 6044,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDUCverlJzKT69tF0mj02ct4f/rHSNk21q/uXm+JrPb9gIhAJ2xqUJ7CIQnjwj4D8dStYtJo80zHYLqvBp/E0rqCPLr"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJkQxG5ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2Vmqy+A//WHclMn49+aRmO+Jxl3SwvGwMAMxvPyNLyCkw823v/TU3yn8D\r\nuCQ+dhpMtq+wAY1HFAEDut1uaIrjPY/pSEpPJqgZ+rojqz7eMySkDQi/Lwyv\r\nhWi9qUeQzS3ST7NW8QAnkqi25vh0WXt2epNrmEgfYw5/RXgaPps0Afs/oKqZ\r\ngTOIf9T7icEvJV19d02K8hNiJQwsndBpYbqbu4uhFs7m6x8481hvAzbxDWd5\r\nDuPOhGbue5oHufvdh9MTshzbxW6RuXgt7ewMQ5yhmPZgt0djrAwcJtGvQ0io\r\ncM/5ZjHNOQ/zeHxXqMSa4RT2lOV8qVquMeqo53DJ+vQVdBPHXkJBAPmF+bj4\r\nCGxsYLkzqKlDyviegnB8S1CUGm6X7rTFGcIrEnmCWsszqeEuhrKDUVCMredY\r\nedZUlOve7UAKB1OtCvrjpZdTVo12oalPOyYNnXwzxfx349P/ZtE5JWUvmsAF\r\nELtiaVDrvpY9TszeegsQknzzSMr43TNkjcK+m+FI54AqN5r2TF6eEyXV5Sqp\r\nvlb2krucXkB0XRoXGO3vOcRutKI7ovJPoJuAcU3T91sxMdXeaNN1tlu8l/yD\r\naos7klD2AHrRHBEoV8MH0LgQg19mF9mFHFL/FpmdeEz+PGrd3oPw13sNkV2B\r\nh8hSFnQQqURm/ENxxQx/WuaZ5m8cxek8uUc=\r\n=8JgF\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "jwlautfmnytj",
+        "email": "jwlautfmnytj@pay-exchange.tech"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jwlautfmnytj",
+            "email": "jwlautfmnytj@pay-exchange.tech"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1khbet-zerkalo-rabochii-1xbet-c-zerkalo2-azurewebsites-0sj864cgn_1.0.0_1682117049724_0.29530897953933866"
+    },
+    "_hasShrinkwrap": false
+}

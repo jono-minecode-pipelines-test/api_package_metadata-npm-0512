@@ -1,0 +1,44 @@
+{
+    "name": "1601lwujiabao",
+    "version": "1.0.0",
+    "description": "\"lianxi\"",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {},
+    "_id": "1601lwujiabao@1.0.0",
+    "_npmVersion": "5.5.1",
+    "_nodeVersion": "8.9.3",
+    "_npmUser": {
+        "name": "happyday",
+        "email": "wujiabao0720@126.com"
+    },
+    "dist": {
+        "integrity": "sha512-KHCnr8r46tqofTyddEekwFQ8qrqoUyIVFHl16E+A9AtBrDnyYP53epG16mh09fFIIRvQ0mTZ6oSCA381dxeQDg==",
+        "shasum": "8442f65fc29e3e6015ac35aa8d035cf0c00e8b48",
+        "tarball": "https://registry.npmjs.org/1601lwujiabao/-/1601lwujiabao-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 369,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDiCb4LEytZUs6GRiWtX/ixGobPhn583H+RhHJ0v4P3sgIhAPdP75eAZ4Q1/CdVxDLx55OZUycI62KNcXUAS62Nb4Zg"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "happyday",
+            "email": "wujiabao0720@126.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1601lwujiabao_1.0.0_1520818210508_0.7800020150401408"
+    },
+    "_hasShrinkwrap": false
+}

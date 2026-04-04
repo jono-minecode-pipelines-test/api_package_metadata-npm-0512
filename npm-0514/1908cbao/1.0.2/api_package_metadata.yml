@@ -1,0 +1,44 @@
+{
+    "name": "1908cbao",
+    "version": "1.0.2",
+    "description": "```\r npm install 1908cbao\r ```\r #\u02b9\ufffd\ufffd\r ```\r var bb=require(\"1908cbao\");\r var mn=bb.sh(\"abcdabcd\",\"a\");\r console.log(mn)\r ```",
+    "main": "02.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1908cbao@1.0.2",
+    "_nodeVersion": "12.8.0",
+    "_npmVersion": "6.10.2",
+    "dist": {
+        "integrity": "sha512-u+Og1aEYCvNOx6ZgkIuk+D2a9AmrdOhpA5xNS7rPEY7WmFoNHOgtjKx8lM7nEG8M93HmuXGCiDJ9rSmVfmjxYw==",
+        "shasum": "85c8abf868bc3712f56e93e1f72f335d78b27d34",
+        "tarball": "https://registry.npmjs.org/1908cbao/-/1908cbao-1.0.2.tgz",
+        "fileCount": 3,
+        "unpackedSize": 721,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueSpCRA9TVsSAnZWagAAo7MP+QFCkjfVFoSqu/Dv8kdp\niCLcYUk8DduRhpUqfgXc4YUK2dDLyJ+z/IfrZHK1ba6Z4NzgePs8pISrjlw8\nVqDQB6YytF0Ap5caFKdjOP0rhuwQU0HMv+7hvUVwI4br+Mnq4I8f9MJJ0jBl\nqjP8BJgy8DzvRDCA+z3ckYNBJKksWK26aAIK3oc19sxuhOAc7n9aq5o7Zjlb\nJKDyFOoP+vv5fjhcXY9O0Kk1VDU1pMsGAWpem4p++xtuA2JQiu6Ili48pjWG\nHqXmq0Oa4V3YOTeGLtpLsMu0YbVWvYooaVWbEB0tjjQwzwgRQRiimXJlOtfg\nu6FlFDR5YvAQVF7N5QrzBIWvODL8AXXMAuneWqGqtSuYZZLXP3v6iYacZgnk\nP9MGk2gqTE/6Su4eTyje1NTnydCXSanJ+zJmv+wKmPS8GvKe8b2gO2/g6xBX\ncVBAADkbdVIrmmvc4OizJzv26a6TVTZPRksH2MoGgG+JDUeCGzYn2MLW1CoY\nMpgsKPPWaJfFxACbm89aIpSHme+jBjxJeRrHL4MuUs67KmGwqauOf+kQfYdZ\nx9bGUmZt/8v8kOHryUUd59Yj/bcKLf666AvJTBVGCSDpMM0CVvflhZVLsB0O\nJ6dSpkUMS4RqKkNkUsFtd/xVGcf8lHyGmSCMLicRR0v52ZJX3X5BNh2HYQXR\nSJz+\r\n=nRnp\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDVpRK3kGERUr1q4uqgtHCYX+beFYWODIl+UWDfJ7op7wIhAPbcBcDnRyqcD3c4IqXtABAAa1I2p7tlzUKtnZm0j+VL"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "weiwu533422",
+        "email": "1095370701@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "weiwu533422",
+            "email": "1095370701@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1908cbao_1.0.2_1634610554335_0.8185429244077116"
+    },
+    "_hasShrinkwrap": false
+}

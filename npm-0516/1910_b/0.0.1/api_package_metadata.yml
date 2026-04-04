@@ -1,0 +1,46 @@
+{
+    "name": "1910_b",
+    "version": "0.0.1",
+    "description": "\u8fd9\u662f\u6d4b\u8bd5\u5305",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "xxx"
+    },
+    "license": "ISC",
+    "_id": "1910_b@0.0.1",
+    "_nodeVersion": "12.10.0",
+    "_npmVersion": "6.10.3",
+    "dist": {
+        "integrity": "sha512-nlDLc3oVonO2OnHTRKXoTjJm+xCsU9Ojbm5qR+R6QsDtHW4bRXGF9lDvMX2cQcT4CQHUz8mZW7f76omaFENqyA==",
+        "shasum": "4b65cc1d63c670ce63519433d63d879e3719aad7",
+        "tarball": "https://registry.npmjs.org/1910_b/-/1910_b-0.0.1.tgz",
+        "fileCount": 2,
+        "unpackedSize": 416,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJe02+wCRA9TVsSAnZWagAApBEP/1fUinApoET5Gds1xRkw\nQV6xA0175G4HUdJVxGswJ5MQdRMMBKI4reTJ2ps3zBe/pBRBtCa2cHJh2MvL\n8ZRDWx7+zzEtU3cFEk0XAh4cwOmRYSAyB81bh60Jrthr6Wx+S60Q9ittKKL2\nWqKOOAmbPwld6fAFkNNn/oVRYulw1m7J2kUaXk2cbNMkrEyql65ZZlBPd8BJ\n8TRnljODvBGnFPwHmiMybOVLDNd/RaDBp2hdyi2olQ/M7kBWUiv/wDRyG4JV\ngat3S0lTxlWS6c+zLnmOy69JA6oNvNMPttMWm1C+bZy5lOFQEv0aILPaBPQk\nZJuUksoqvKOYs/BJCVlafh1AdiPHnFfk+bfcLS68KUusD9Ymyu6deZQeOd07\nhzh5bTv15EgCpYZd/edYRYQ9Xvy2/7MSoXkbeOze9sf7z0h5z44v8dcw+FPy\nXj3j4lvR/N1b6jDACzbmM4WetvfUZwwwEDJpkFtG7yzQA7yAmhRzP1vlL5cA\ndI+KR9UCa4/EIsZwd9xnu2wLmFilTvyGlyeXfwum0V+1t7/udUhx5sICHpqu\nKbTSpM+3r1sJCfOqEXYthr2J6worv1G+Oruwrp/3F828F1KS3eMKE0o2eTOE\nFmkfpPbCYK6s5KeKJ2F8qMmF1k7vq0f/b4/sAUdhGqX01f2nOf6a0mMUcA1O\n7JfS\r\n=Bqe9\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBUQmfDTDisfciobKxF9AFROnNRBtRYhsgyoFyTYmnxyAiAn/OJLKVqPx25TDbz5xESH/cqsiOHK3Qht/6MunfLxZA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "bjw121356",
+            "email": "1356223946@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "bjw121356",
+        "email": "1356223946@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1910_b_0.0.1_1590914992242_0.14672987797901937"
+    },
+    "_hasShrinkwrap": false
+}
