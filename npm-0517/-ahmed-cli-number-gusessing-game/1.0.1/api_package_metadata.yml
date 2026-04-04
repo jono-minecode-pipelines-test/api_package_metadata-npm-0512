@@ -1,0 +1,54 @@
+{
+    "name": "-ahmed-cli-number-gusessing-game",
+    "version": "1.0.1",
+    "description": "This is a number guessing game ",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "-ahmed-cli-number-gusessing-game": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-ahmed-cli-number-gusessing-game@1.0.1",
+    "gitHead": "011e90a8a972a6eb2872a9c1a84a018e84fd3cb6",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-zuWb6chpVXKI7h5/++2oPwuVpq4B/GW8ygAguCxEbE5EXHDWkd415gf2tevYetUGvZQd6lx0F4oAWRCPmmrFNA==",
+        "shasum": "93529bc50fdb19361181b582ac18c112d64dcc10",
+        "tarball": "https://registry.npmjs.org/-ahmed-cli-number-gusessing-game/-/-ahmed-cli-number-gusessing-game-1.0.1.tgz",
+        "fileCount": 5,
+        "unpackedSize": 13749,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEQoNQc+4YpOmf0mwhx0rGttWuXcuLRA0z2Qv6f3pAhIAiB6MPR23DvYFEglX924BCgmLeFAUI7WwGEosAurn4d7WA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "m60ahmed",
+        "email": "ahmedarain0012@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "m60ahmed",
+            "email": "ahmedarain0012@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-ahmed-cli-number-gusessing-game_1.0.1_1711454764107_0.20769607823741532"
+    },
+    "_hasShrinkwrap": false
+}

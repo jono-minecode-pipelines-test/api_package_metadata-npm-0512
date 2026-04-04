@@ -1,0 +1,48 @@
+{
+    "name": "02-xiezhi-webpack-numbers",
+    "version": "1.0.1",
+    "main": "dist/webpack-numbers.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "lodash": "^4.17.21",
+        "webpack": "^5.61.0",
+        "webpack-cli": "^4.9.1"
+    },
+    "_id": "02-xiezhi-webpack-numbers@1.0.1",
+    "_nodeVersion": "20.16.0",
+    "_npmVersion": "10.8.1",
+    "dist": {
+        "integrity": "sha512-hrGenRsPLKV+N/0/4kWM6cQsHJaODZg6Z6R65UjlOx6atlXpYLqzINxB5wO0rq6rv5jwK8N7nZTRzZhGL+xkiA==",
+        "shasum": "779cbad2213f0effc125559fff3adf43d9d5f6bd",
+        "tarball": "https://registry.npmjs.org/02-xiezhi-webpack-numbers/-/02-xiezhi-webpack-numbers-1.0.1.tgz",
+        "fileCount": 7,
+        "unpackedSize": 3066,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIChGiGOlHGrmpKE4fdJRSi5A8jngvcbqCj2zcNiXRGNJAiB4zplEM/Dd0ZxL67x5ldNFJPzuRdsl/m3qzJ9+/VOGYw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "welen8697",
+        "email": "125653231@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "welen8697",
+            "email": "125653231@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-xiezhi-webpack-numbers_1.0.1_1725181423508_0.915148032826975"
+    },
+    "_hasShrinkwrap": false
+}

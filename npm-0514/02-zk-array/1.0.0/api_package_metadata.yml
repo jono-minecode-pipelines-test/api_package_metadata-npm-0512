@@ -1,0 +1,51 @@
+{
+    "name": "02-zk-array",
+    "version": "1.0.0",
+    "description": "\u4e00\u6b3e\u5c01\u88c5\u6570\u7ec4\u7684\u5e93",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "hm-array",
+        "vue",
+        "\u6570\u7ec4"
+    ],
+    "author": {
+        "name": "zk-com"
+    },
+    "license": "ISC",
+    "_id": "02-zk-array@1.0.0",
+    "_nodeVersion": "16.15.0",
+    "_npmVersion": "8.5.5",
+    "dist": {
+        "integrity": "sha512-QfclP4RPsrn/ghzQcqBucyIHJbD7J9lDxuPexaV6UXVINabSHCBkL0SFIgwH6Lx6WpVM7AuE6HJN6El4T1mYVA==",
+        "shasum": "874e8f38190a0c2c9949999dde1420130f763cc7",
+        "tarball": "https://registry.npmjs.org/02-zk-array/-/02-zk-array-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1006,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDxp3rFGMU845ian4sgyFlsR7PPuoC1AJZyrywjyoPa0AIhANQkWouJ8pMrT9mx8Yq0eQxXmIfTKAhecJQpYuXFff7C"
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjXLnkACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmpWbBAAnVZL58a5rOklUpLARXDVP4Pmr5Ya/4nSM+ipOBJJ2UsP2kXB\r\nEdO6AoiEAEbSAvaXiuqPrhnNMip+og++VmJdZJJpmjoJKQsafx/EQTEGuQJ6\r\nSqK/CbJGuBILYM9uwpVJ4etacBYBvEHxS1/U2MzWUYO5BJSDEDSLqIK2WMMZ\r\n2iEPaTfxSxVuq5m0C802/rBFsw/bB2rJ+0sHYCzbwrF11J6KuY8WVVi6N6ok\r\nl+MjUfTXSDlhTDxJKrWixoGdNtfvz1aZiTQZdDjI4OOcFBH/i7NtDfNRHsBG\r\niYQGmj/ri9MP3IOHEPjAQDWC5fi4Eiwu88Cz9Ai94sKqD0rVVv6f9Nc8f2fX\r\nyXc6Rxh3mvfrbUXHURmiauVI3JKpLRbwkzcNFJpke+ksW1rS3MHSWHmGc8M4\r\nQaMm1ueQNLCNXetQuW4B66AbhjMo5Pf48QmYulNok+xWnNyEwEtHdABAeVCf\r\niiyVj5xyJdFEIqr3Hw3jpGds433Y0oXADGmcsRXBLFU5RYrlF/ynJ2vsGiJw\r\nPjIa1XsftSYhI6Smppj3aXlFC8OL8fvehqcz13fyCgvclu1fKgfxCfTmraIG\r\nB/O4YTGaFpgKdgV/Y4GvdLppfIVpcr6Rqc39EOSFC+3B8WU4leVRH13ejKCS\r\no6HZr28rPLkKAsA+9x5OiTD5IDuqRNQVt0w=\r\n=uFW7\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "zk-com",
+        "email": "1782267540@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zk-com",
+            "email": "1782267540@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-zk-array_1.0.0_1667021284236_0.09137523448453155"
+    },
+    "_hasShrinkwrap": false
+}
